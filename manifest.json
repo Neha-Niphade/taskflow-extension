@@ -4,6 +4,9 @@
   "name": "TaskFlow",
   "version": "1.0.0",
   "description": "A simple productivity and task management extension.",
+  "permissions": [
+    "storage"
+  ],
   "action": {
     "default_popup": "popup.html",
     "default_title": "TaskFlow"
